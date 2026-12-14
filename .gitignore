@@ -1,3 +1,12 @@
 
 *.pdf
 *.docx
+
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
